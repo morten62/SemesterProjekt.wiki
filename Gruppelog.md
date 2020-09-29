@@ -30,10 +30,11 @@ Referat: Vejleder havde komplikationer med at møde, og et vejledermøde blev ho
 ### Tirsdag - Projektarbejde <br>
 Sted: Ø20-604b-1 <br>
 Tidspunkt: 08:15 <br>
-Forberedelse: Problemorienteret projektarbejde <br>
+Forberedelse: Problemorienteret projektarbejde 05 og 06 <br>
 Dagsorden: Valg af verdensmål, problemformulering(Hovedspørgsmål og underspørgsmål) <br>
 Tilstede: <br>
-Referat: <br>
+Referat: Verdensmål 6: Rent vand og sanitet er blevet valgt, med henblik på undermål 4.  <br>
+Formidling af problemformulering. <br>
 
 ### Tirsdag - Vejledermøde <br>
 
