@@ -28,10 +28,10 @@ Referat: Vejleder havde komplikationer med at møde, og et vejledermøde blev ho
 
 ## Uge 40<br>
 ### Tirsdag - Projektarbejde <br>
-Sted: <br>
-Tidspunkt: <br>
-Forberedelse: <br>
-Dagsorden: Valg  <br>
+Sted: Ø20-604b-1 <br>
+Tidspunkt: 08:15 <br>
+Forberedelse: Problemorienteret projektarbejde <br>
+Dagsorden: Valg af verdensmål, problemformulering(Hovedspørgsmål og underspørgsmål) <br>
 Tilstede: <br>
 Referat: <br>
 
