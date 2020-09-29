@@ -6,7 +6,7 @@ Sted: Ø20-604b-1 <br>
 Tidspunkt: 08:15 <br>
 Forberedelse: Problemorienteret projektarbejde 3 og 4 <br>
 Dagsorden: Gruppeaftale, Vejlederaftale, FN's verdensmål <br>
-Tilstede: Alle tilstedeværende<br>
+Fraværende: Alle tilstedeværende<br>
 Referat:
 Følgende verdensmål blev kastet op på tavlen:<br>
 1 Afskaf fattigdom.<br>
@@ -23,7 +23,7 @@ Sted: Ø20-604b-1<br>
 Tidspunkt: 08:15<br>
 Forberedelse: Ingen<br>
 Dagsorden: Diskussion omkring vejlederaftale<br>
-Tilstede: Alle tilstedeværende<br>
+Fraværende: Alle tilstedeværende<br>
 Referat: Vejleder havde komplikationer med at møde, og et vejledermøde blev holdt fælles med alle, og der var derfor ingen gruppevejledning.<br>
 
 ## Uge 40<br>
@@ -32,7 +32,7 @@ Sted: Ø20-604b-1 <br>
 Tidspunkt: 08:15 <br>
 Forberedelse: Problemorienteret projektarbejde 05 og 06 <br>
 Dagsorden: Valg af verdensmål, problemformulering(Hovedspørgsmål og underspørgsmål) <br>
-Tilstede: Farhiya syg. Simon forsinket(mødt kl 9:30) <br>
+Fraværende: Farhiya syg. Simon forsinket(mødt kl 9:30) <br>
 Referat: Verdensmål 6: Rent vand og sanitet er blevet valgt, med henblik på undermål 4.  <br>
 Formidling af problemformulering. <br>
 
@@ -42,8 +42,8 @@ Sted: Ø20-604b-1 <br>
 Tidspunkt: 12:00 <br>
 Forberedelse: <br>
 Dagsorden: Snak om vejlederaftale, diskussion omkring projekt, samt problemformulering <br>
-Tilstede: Farhiya syg <br>
-Referat: <br>
+Fraværende: Farhiya syg <br>
+Referat: Der er blev snakke med Henrik omkring status på projekt. Gennemgang af vejleder/gruppeaftale. Information omkring problemanalyse <br>
 
 
 
