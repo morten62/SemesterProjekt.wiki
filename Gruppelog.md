@@ -32,17 +32,17 @@ Sted: Ø20-604b-1 <br>
 Tidspunkt: 08:15 <br>
 Forberedelse: Problemorienteret projektarbejde 05 og 06 <br>
 Dagsorden: Valg af verdensmål, problemformulering(Hovedspørgsmål og underspørgsmål) <br>
-Tilstede: <br>
+Tilstede: Farhiya syg. Simon forsinket(mødt kl 9:30) <br>
 Referat: Verdensmål 6: Rent vand og sanitet er blevet valgt, med henblik på undermål 4.  <br>
 Formidling af problemformulering. <br>
 
 ### Tirsdag - Vejledermøde <br>
 
-Sted: <br>
-Tidspunkt: <br>
+Sted: Ø20-604b-1 <br>
+Tidspunkt: 12:00 <br>
 Forberedelse: <br>
-Dagsorden: <br>
-Tilstede: <br>
+Dagsorden: Snak om vejlederaftale, diskussion omkring projekt, samt problemformulering <br>
+Tilstede: Farhiya syg <br>
 Referat: <br>
 
 
