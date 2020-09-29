@@ -26,6 +26,25 @@ Dagsorden: Diskussion omkring vejlederaftale<br>
 Tilstede: Alle tilstedeværende<br>
 Referat: Vejleder havde komplikationer med at møde, og et vejledermøde blev holdt fælles med alle, og der var derfor ingen gruppevejledning.<br>
 
+## Uge 40<br>
+### Tirsdag - Projektarbejde <br>
+Sted: <br>
+Tidspunkt: <br>
+Forberedelse: <br>
+Dagsorden: Valg  <br>
+Tilstede: <br>
+Referat: <br>
+
+### Tirsdag - Vejledermøde <br>
+
+Sted: <br>
+Tidspunkt: <br>
+Forberedelse: <br>
+Dagsorden: <br>
+Tilstede: <br>
+Referat: <br>
+
+
 
 
 
