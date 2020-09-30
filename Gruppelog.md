@@ -50,5 +50,5 @@ Sted: Microsoft Teams <br>
 Forberedelse: Ingen <br>
 Dagsorden: At færdigøre problemanalysen, samt præsentation af den. <br>
 Fraværende: Ingen <br>
-Referat:
+Referat: Problemanalysen blev færdiggjort, og ændringer i problemformuleringen blev foretaget herud fra. Præsentation af problemformuleringen færdiggjort <br>
 
