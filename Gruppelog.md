@@ -45,7 +45,10 @@ Dagsorden: Snak om vejlederaftale, diskussion omkring projekt, samt problemformu
 Fraværende: Farhiya syg <br>
 Referat: Der er blev snakke med Henrik omkring status på projekt. Gennemgang af vejleder/gruppeaftale. Information omkring problemanalyse <br>
 
-
-
-
+### Onsdag- Projektarbejde <br>
+Sted: Microsoft Teams <br>
+Forberedelse: Ingen <br>
+Dagsorden: At færdigøre problemanalysen, samt præsentation af den. <br>
+Fraværende: Ingen <br>
+Referat:
 
