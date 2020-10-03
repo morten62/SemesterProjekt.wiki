@@ -56,5 +56,5 @@ Referat: Problemanalysen blev færdiggjort, og ændringer i problemformuleringen
 Sted: Microsoft Teams <br>
 Forberedelse: Ingen <br>
 Dagsorden: Færdiggørelse af af posteren <br>
-Fraværende: <br>
+Fraværende:Omar <br>
 Referat: <br>
