@@ -57,4 +57,4 @@ Sted: Microsoft Teams <br>
 Forberedelse: Ingen <br>
 Dagsorden: Færdiggørelse af af posteren <br>
 Fraværende:Omar <br>
-Referat: Posteren blev færdiggjort. Hertil et udkast af vores projektgrundlag indeholdende introduktion, problemformulering, afgrænsning, metoder og tidsplan.   <br>
+Referat: Posteren blev færdiggjort. Hertil et udkast af vores projektgrundlag indeholdende introduktion, problemformulering, afgrænsning, metoder og tidsplan. Poster er afleveret til vejleder <br>
