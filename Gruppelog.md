@@ -52,3 +52,9 @@ Dagsorden: At færdigøre problemanalysen, samt præsentation af den. <br>
 Fraværende: Ingen <br>
 Referat: Problemanalysen blev færdiggjort, og ændringer i problemformuleringen blev foretaget herud fra. Præsentation af problemformuleringen færdiggjort <br>
 
+### Lørdag- Projektarbejde <br>
+Sted: Microsoft Teams <br>
+Forberedelse: Ingen <br>
+Dagsorden: Færdiggørelse af af posteren <br>
+Fraværende: <br>
+Referat: <br>
