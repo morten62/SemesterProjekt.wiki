@@ -56,5 +56,13 @@ Referat: Problemanalysen blev færdiggjort, og ændringer i problemformuleringen
 Sted: Microsoft Teams <br>
 Forberedelse: Ingen <br>
 Dagsorden: Færdiggørelse af af posteren <br>
-Fraværende:Omar <br>
+Fraværende: Omar <br>
 Referat: Posteren blev færdiggjort. Hertil et udkast af vores projektgrundlag indeholdende introduktion, problemformulering, afgrænsning, metoder og tidsplan. Poster er afleveret til vejleder <br>
+
+## Uge 41<br>
+### Tirsdag - Projektarbejde <br>
+Sted: U92 <br>
+Forberedelse: E-tivitet 07 <br>
+Dagsorden: Færdiggøre projektgrundlag, ud fra feedback til postersession. <br>
+Fraværende: Omar (mødt 10:30) <br>
+Referat: Projektgrundlaget blev færdiggjort og posteren opdateret. Koden til "World of Zuul" blev gennemgået fælles i gruppen. <br>
