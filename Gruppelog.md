@@ -67,7 +67,7 @@ Dagsorden: Færdiggøre projektgrundlag, ud fra feedback til postersession. <br>
 Fraværende: Omar (mødt 10:30) <br>
 Referat: Projektgrundlaget blev færdiggjort og posteren opdateret. Koden til "World of Zuul" blev gennemgået fælles i gruppen. <br>
 
-## Uge 41<br>
+## Uge 43<br>
 ### Torsdag - Projektarbejde <br>
 Sted: U146 <br>
 Forberedelse: Ingen <br>
