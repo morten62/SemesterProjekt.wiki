@@ -72,12 +72,16 @@ Referat: Projektgrundlaget blev færdiggjort og posteren opdateret. Koden til "W
 Sted: U146 <br>
 Forberedelse: Ingen <br>
 Dagsorden: Påbegyndelse af programudviklingsfasen. <br>
-Fraværende: Omar <br>
-Referat: <br>
+Fraværende: Omar (mødt 13:30) <br>
+Referat: Idegenerering og  <br>
 
 ### Torsdag - Vejledermøde <br>
 Sted: U146 <br>
 Forberedelse: Ingen <br>
 Dagsorden: Påbegyndelse af programudviklingsfasen. <br>
-Fraværende: Omar <br>
-Referat: <br>
+Fraværende: <br>
+Referat: Måske lave statemachines (tilstandsdiagrammer) på vores diagrammer. 
+Analyseklassediagram – komplet, men ikke korrekt her i analysefasen. – måske verb/noun analyse for at finde frem til dette.
+Problemtræ, der handler om hvad vores problem er.
+Lav en mvp (minimal viable product) – hvad skal der til for at vi har løst opgaven. Der kan bygges til senere.
+Dertil blev der snakket om ambitionsniveauet, og omfanget af spillet og analysen.  <br>
