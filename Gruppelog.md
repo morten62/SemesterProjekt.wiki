@@ -73,7 +73,7 @@ Sted: U146 <br>
 Forberedelse: Ingen <br>
 Dagsorden: Påbegyndelse af programudviklingsfasen. <br>
 Fraværende: Omar (mødt 13:30) <br>
-Referat: Idegenerering og  <br>
+Referat: Idegenerering og analyse  <br>
 
 ### Torsdag - Vejledermøde <br>
 Sted: U146 <br>
