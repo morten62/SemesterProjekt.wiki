@@ -85,3 +85,8 @@ Analyseklassediagram – komplet, men ikke korrekt her i analysefasen. – måsk
 Problemtræ, der handler om hvad vores problem er.
 Lav en mvp (minimal viable product) – hvad skal der til for at vi har løst opgaven. Der kan bygges til senere.
 Dertil blev der snakket om ambitionsniveauet, og omfanget af spillet og analysen.  <br>
+
+## Uge 44 <br>
+### Tirsdag - Projektarbejde <br>
+Forberedelse: <br>
+Dagsordnen: Lave en mvp (minimal viable product), klasseanalyse diagram, uml diagram, og generel planlægning af implementeringsfasen. <br>
