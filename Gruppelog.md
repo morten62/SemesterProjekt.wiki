@@ -79,7 +79,7 @@ Referat: Idegenerering og  <br>
 Sted: U146 <br>
 Forberedelse: Ingen <br>
 Dagsorden: Påbegyndelse af programudviklingsfasen. <br>
-Fraværende: <br>
+Fraværende: Ingen <br>
 Referat: Måske lave statemachines (tilstandsdiagrammer) på vores diagrammer. 
 Analyseklassediagram – komplet, men ikke korrekt her i analysefasen. – måske verb/noun analyse for at finde frem til dette.
 Problemtræ, der handler om hvad vores problem er.
