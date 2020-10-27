@@ -47,6 +47,7 @@ Referat: Der er blev snakke med Henrik omkring status på projekt. Gennemgang af
 
 ### Onsdag- Projektarbejde <br>
 Sted: Microsoft Teams <br>
+Tidspunkt: 12:00 <br>
 Forberedelse: Ingen <br>
 Dagsorden: At færdigøre problemanalysen, samt præsentation af den. <br>
 Fraværende: Ingen <br>
@@ -54,6 +55,7 @@ Referat: Problemanalysen blev færdiggjort, og ændringer i problemformuleringen
 
 ### Lørdag- Projektarbejde <br>
 Sted: Microsoft Teams <br>
+Tidspunkt: 10:00 <br>
 Forberedelse: Ingen <br>
 Dagsorden: Færdiggørelse af af posteren <br>
 Fraværende: Omar <br>
@@ -62,6 +64,7 @@ Referat: Posteren blev færdiggjort. Hertil et udkast af vores projektgrundlag i
 ## Uge 41<br>
 ### Tirsdag - Projektarbejde <br>
 Sted: U92 <br>
+Tidspunkt: 08:15 <br>
 Forberedelse: E-tivitet 07 <br>
 Dagsorden: Færdiggøre projektgrundlag, ud fra feedback til postersession. <br>
 Fraværende: Omar (mødt 10:30) <br>
@@ -70,6 +73,7 @@ Referat: Projektgrundlaget blev færdiggjort og posteren opdateret. Koden til "W
 ## Uge 43<br>
 ### Torsdag - Projektarbejde <br>
 Sted: U146 <br>
+Tidspunkt: 10:00 <br>
 Forberedelse: Ingen <br>
 Dagsorden: Påbegyndelse af programudviklingsfasen. <br>
 Fraværende: Omar (mødt 13:30) <br>
@@ -77,6 +81,7 @@ Referat: Idegenerering og analyse  <br>
 
 ### Torsdag - Vejledermøde <br>
 Sted: U146 <br>
+Tidspunkt: 15:00 <br>
 Forberedelse: Ingen <br>
 Dagsorden: Påbegyndelse af programudviklingsfasen. <br>
 Fraværende: Ingen <br>
@@ -89,6 +94,7 @@ Dertil blev der snakket om ambitionsniveauet, og omfanget af spillet og analysen
 ## Uge 44 <br>
 ### Tirsdag - Projektarbejde <br>
 Sted: Ø20-604b-1 <br>
+Tidspunkt: 08:15 <br>
 Forberedelse: E-tivitet 08 <br>
 Dagsordnen: Lave en mvp (minimal viable product), klasseanalyse diagram, uml diagram, og generel planlægning af implementeringsfasen. <br>
 Fraværende: Omar(mødt kl 08:30) <br>
