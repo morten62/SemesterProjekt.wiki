@@ -80,7 +80,7 @@ Sted: U146 <br>
 Forberedelse: Ingen <br>
 Dagsorden: Påbegyndelse af programudviklingsfasen. <br>
 Fraværende: Ingen <br>
-Referat: Måske lave statemachines (tilstandsdiagrammer) på vores diagrammer. 
+Referat: Måske lave statemachines (tilstandsdiagrammer) på vores diagrammer. <br>
 Analyseklassediagram – komplet, men ikke korrekt her i analysefasen. – måske verb/noun analyse for at finde frem til dette.
 Problemtræ, der handler om hvad vores problem er.
 Lav en mvp (minimal viable product) – hvad skal der til for at vi har løst opgaven. Der kan bygges til senere.
@@ -88,5 +88,8 @@ Dertil blev der snakket om ambitionsniveauet, og omfanget af spillet og analysen
 
 ## Uge 44 <br>
 ### Tirsdag - Projektarbejde <br>
-Forberedelse: <br>
+Sted: Ø20-604b-1 <br>
+Forberedelse: E-tivitet 08 <br>
 Dagsordnen: Lave en mvp (minimal viable product), klasseanalyse diagram, uml diagram, og generel planlægning af implementeringsfasen. <br>
+Fraværende: Omar, Farhiya <br>
+Referat: <br>
