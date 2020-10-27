@@ -92,4 +92,4 @@ Sted: Ø20-604b-1 <br>
 Forberedelse: E-tivitet 08 <br>
 Dagsordnen: Lave en mvp (minimal viable product), klasseanalyse diagram, uml diagram, og generel planlægning af implementeringsfasen. <br>
 Fraværende: Omar(mødt kl 08:30) <br>
-Referat: <br>
+Referat: Efter møde med vejleder, er det ny uddybt nærmere hvad analyse og designfasen indeholder. Gruppen er derfor nu gået i gang med Kravspecifikation. <br>
