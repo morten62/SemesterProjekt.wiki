@@ -102,8 +102,8 @@ Referat: Efter kort møde med vejleder, er det ny uddybt nærmere hvad analyse o
 
 ### Onsdag - Projektarbejde <br>
 Sted: Microsoft teams <br>
-Tidspunkt: 12:00 <br>
+Tidspunkt: 12:00-13:30 <br>
 Forberedelse: Ingen <br>
 Dagsorden: Færdiggøre analysefasen, og komme så langt med designfasen som muligt <br>
 Fraværende: Ingen <br>
-Referat: <br>
+Referat: Klasseanalysediagrammet er blevet færdiggjort. <br>
