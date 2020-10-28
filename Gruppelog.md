@@ -105,5 +105,5 @@ Sted: Microsoft teams <br>
 Tidspunkt: 12:00 <br>
 Forberedelse: Ingen <br>
 Dagsorden: Færdiggøre analysefasen, og komme så langt med designfasen som muligt <br>
-Fraværende: Omar <br>
+Fraværende: Ingen <br>
 Referat: <br>
