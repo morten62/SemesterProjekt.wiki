@@ -99,3 +99,11 @@ Forberedelse: E-tivitet 08 <br>
 Dagsordnen: Lave en mvp (minimal viable product), klasseanalyse diagram, uml diagram, og generel planlægning af implementeringsfasen. <br>
 Fraværende: Omar(mødt kl 08:30) <br>
 Referat: Efter kort møde med vejleder, er det ny uddybt nærmere hvad analyse og designfasen indeholder. Gruppen er derfor nu gået i gang med Kravspecifikation. Udførelse af kravspecifikation, verb/noun analyse, crc kort. <br>
+
+### Onsdag - Projektarbejde <br>
+Sted: Microsoft teams <br>
+Tidspunkt: 12:00 <br>
+Forberedelse: Ingen <br>
+Dagsorden: Færdiggøre analysefasen, og komme så langt med designfasen som muligt <br>
+Fraværende: Omar <br>
+Referat: <br>
