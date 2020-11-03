@@ -107,3 +107,13 @@ Forberedelse: Ingen <br>
 Dagsorden: Færdiggøre analysefasen, og komme så langt med designfasen som muligt <br>
 Fraværende: Ingen <br>
 Referat: Klasseanalysediagrammet er blevet færdiggjort. <br>
+
+## Uge 45 <br>
+### Tirsdag - Projektarbejde <br> 
+Sted: Ø20-604b-1 <br>
+Tidspunkt: 08:15 <br>
+Forberedelse: Ingen <br>
+Dagsorden: Designfasen skal så vidt muligt færdiggøres <br>
+Fraværende: <br>
+Referat: <br>
+
