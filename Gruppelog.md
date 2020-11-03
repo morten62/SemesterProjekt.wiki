@@ -115,5 +115,5 @@ Tidspunkt: 08:15 <br>
 Forberedelse: Ingen <br>
 Dagsorden: Designfasen skal så vidt muligt færdiggøres <br>
 Fraværende: Omar(mødt 9:30) <br>
-Referat: <br>
+Referat: Designklasse diagrammet er færdiggjort. Flere elementer af a spillet, der skal tilføjes, er blevet udarbejdet. Programmeringsopgaver er uddelt.<br>
 
