@@ -114,6 +114,6 @@ Sted: Ø20-604b-1 <br>
 Tidspunkt: 08:15 <br>
 Forberedelse: Ingen <br>
 Dagsorden: Designfasen skal så vidt muligt færdiggøres <br>
-Fraværende: Omar <br>
+Fraværende: Omar(mødt 9:30) <br>
 Referat: <br>
 
