@@ -117,3 +117,11 @@ Dagsorden: Designfasen skal så vidt muligt færdiggøres <br>
 Fraværende: Omar(mødt 9:30, gået 13:00) <br>
 Referat: Designklasse diagrammet er færdiggjort. Flere elementer af a spillet, der skal tilføjes, er blevet udarbejdet. Programmeringsopgaver er uddelt.<br>
 
+### Torsdag - Projektarbejde <br>
+Sted: Microsoft Teams <br>
+Tidspunkt: 12:00 - 13:00 <br>
+Forberedelse: Arbejde på spillet <br>
+Dagsorden: Opsamling på hvor langt folk er kommet med deres programmeringsopgaver. <br>
+Fraværende: Omar(mødt kl 12:00) <br>
+Referat: Der blev samlet op på hvor langt folk var med deres respektive opgaver. Der blev diskuteret om det var muligt at tilføje flere klasser. <br>
+
