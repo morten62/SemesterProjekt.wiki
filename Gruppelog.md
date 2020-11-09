@@ -132,3 +132,11 @@ Dagsorden: At samle 1# iteration af spillet, og aflevere dette sammen med udkast
 Forberedelse: Hver person laver deres del af spillet færdigt. <br>
 Fraværende: Omar <br>
 Referat: Alle klasser blev samlet, og mere funktionalitet blev tilføjet. Flere metoder skulle oprettes før vi fik den funktionalitet vi ønskede. Spillet blev ikke færdiggjort, og et nyt projektmøde blev derfor aftalt. <br>
+
+## Uge 46 <br>
+Sted: Microsoft Teams <br>
+Tidspunkt: 16:00 - <br>
+Dagsorden: Færdiggøre og aflevere spillet samt udkast af rapporten <br>
+Forberedelse: Ingen <br>
+Fraværende: Omar <br>
+Referat: <br>
