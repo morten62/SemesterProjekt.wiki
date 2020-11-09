@@ -127,7 +127,7 @@ Referat: Der blev samlet op på hvor langt folk var med deres respektive opgaver
 
 ### Søndag - Projektarbejde <br>
 Sted: Microsoft Teams <br>
-Tidspunkt: 19:00 - <br>
+Tidspunkt: 19:00 - 23:30 <br>
 Dagsorden: At samle 1# iteration af spillet, og aflevere dette sammen med udkastet til rapporten <br>
 Forberedelse: Hver person laver deres del af spillet færdigt. <br>
 Fraværende: Omar <br>
