@@ -137,8 +137,8 @@ Referat: Alle klasser blev samlet, og mere funktionalitet blev tilføjet. Flere 
 
 ### Mandag- Projektarbejde <br>
 Sted: Microsoft Teams <br>
-Tidspunkt: 16:00 -18:00, 21:30- <br>
+Tidspunkt: 16:00 -18:00, 21:30-23:00 <br>
 Dagsorden: Færdiggøre og aflevere spillet samt udkast af rapporten <br>
 Forberedelse: Ingen <br>
 Fraværende: Omar, Morten(mødt kl 16:15) <br>
-Referat: Scoresystemet blev færdigjort, og det er nu muligt at vinde spillet. <br>
+Referat: Scoresystemet blev færdigjort, og det er nu muligt at vinde spillet. Quizzen blev tilføjet og det sidste blev finpudset. Dertil blev kildekoden samt udkastet til rapporten afleveret <br>
