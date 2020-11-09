@@ -140,5 +140,5 @@ Sted: Microsoft Teams <br>
 Tidspunkt: 16:00 - <br>
 Dagsorden: Færdiggøre og aflevere spillet samt udkast af rapporten <br>
 Forberedelse: Ingen <br>
-Fraværende: Omar <br>
+Fraværende: Omar, Morten <br>
 Referat: <br>
