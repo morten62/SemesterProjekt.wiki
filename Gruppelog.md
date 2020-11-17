@@ -167,4 +167,10 @@ Tilbagemelding fra vejleder: Introduktion ikke klart hvad rapporten handler om, 
 <br><br>
 Beslutning: top-down synsvinkel<br>
 Point and click w. annimation
-Inventory med billeder.
+Inventory med billeder.<br>
+ToDoList<br>
+Baggrundsbilleder til rum<br>
+Billeder af Items (.png)<br>
+miniature af Items<br>
+Billede af karakter<br>
+Oprette en version af spillet ver. 1.0 som JavaFx Projekt<br>
