@@ -142,3 +142,15 @@ Dagsorden: Færdiggøre og aflevere spillet samt udkast af rapporten <br>
 Forberedelse: Ingen <br>
 Fraværende: Omar, Morten(mødt kl 16:15) <br>
 Referat: Scoresystemet blev færdigjort, og det er nu muligt at vinde spillet. Quizzen blev tilføjet og det sidste blev finpudset. Dertil blev kildekoden samt udkastet til rapporten afleveret <br>
+
+## Uge 47 <br>
+### Tirsdag - Projektarbejde <br>
+Tidspunkt: 08:15 - 14:00 <br>
+Dagsorden: <br>
+Analyse af hvad vi mangler på eksisterende spil<br>
+Layout af grafisk brugerflade<br>
+Tidsplan for videre frem<br>
+Forberedelse: Ingen <br>
+Fraværende: Omar, Mike(syg) 
+
+
