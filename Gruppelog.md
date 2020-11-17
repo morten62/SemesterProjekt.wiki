@@ -153,4 +153,5 @@ Tidsplan for videre frem<br>
 Forberedelse: Ingen <br>
 Fraværende: Omar, Mike(syg) 
 
-
+Tilbagemelding fra vejleder (fælles)
+Referencer skal gerne indgå i tekst. Ryd op i rapportteksten så der ikke er hjælpetekster mv. Alt skal nummereres. Husk figurtekst. Start ikke med et citat. Vær specifik i sprogbrug.
