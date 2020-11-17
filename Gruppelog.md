@@ -147,9 +147,9 @@ Referat: Scoresystemet blev færdigjort, og det er nu muligt at vinde spillet. Q
 ### Tirsdag - Projektarbejde <br>
 Tidspunkt: 08:15 - 14:00 <br>
 Dagsorden: <br>
-Analyse af hvad vi mangler på eksisterende spil<br>
+Analyse af, hvad vi mangler på eksisterende spil<br>
 Layout af grafisk brugerflade<br>
-Tidsplan for videre frem<br>
+Tidsplan for videre arbejde<br>
 Forberedelse: Ingen <br>
 Fraværende: Omar, Mike(syg) 
 
