@@ -158,4 +158,4 @@ Referencer skal gerne indgå i tekst. Ryd op i rapportteksten så der ikke er hj
 
 Tilbagemelding fra vejleder: Introduktion ikke klart hvad rapporten handler om, ikke skriv retoriske spørgsmål. Fortæl hvis ting hører sammen, i afgræsning ikke bruge #Vi har#, forhold jer til projektet. Krav er ikke omskrevet til vores projekt. Kig på funktionelle krav.
 
-
+Beslutning: 
