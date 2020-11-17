@@ -143,6 +143,13 @@ Forberedelse: Ingen <br>
 Fraværende: Omar, Morten(mødt kl 16:15) <br>
 Referat: Scoresystemet blev færdigjort, og det er nu muligt at vinde spillet. Quizzen blev tilføjet og det sidste blev finpudset. Dertil blev kildekoden samt udkastet til rapporten afleveret <br>
 
+## Uge 46 <br>
+### Tirsdag - Fremlægge projektarbejde <br>
+Tidspunkt: 08:15 - 14:00 <br>
+Dagsorden: <br>
+Forberedelse: Ingen <br>
+Fraværende: Omar 
+
 ## Uge 47 <br>
 ### Tirsdag - Projektarbejde <br>
 Tidspunkt: 08:15 - 14:00 <br>
@@ -158,4 +165,6 @@ Referencer skal gerne indgå i tekst. Ryd op i rapportteksten så der ikke er hj
 <br>
 Tilbagemelding fra vejleder: Introduktion ikke klart hvad rapporten handler om, ikke skriv retoriske spørgsmål. Fortæl hvis ting hører sammen, i afgræsning ikke bruge #Vi har#, forhold jer til projektet. Krav er ikke omskrevet til vores projekt. Kig på funktionelle krav.
 <br><br>
-Beslutning: Vi laver top-down synsvinkel
+Beslutning: top-down synsvinkel<br>
+Point and click w. annimation
+Inventory med billeder.
