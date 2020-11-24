@@ -174,3 +174,11 @@ Billeder af Items (.png)<br>
 miniature af Items<br>
 Billede af karakter<br>
 Oprette en version af spillet ver. 1.0 som JavaFx Projekt<br>
+
+##Uge 48 <br>
+##Tirsdag <br>
+Tidspunkt: 08:15-14:00 <br>¨
+Dagsorden: Planlægge GitHub opsætning. <br>
+Forberedelse: Ingen <br>
+Fraværende: Omar <br>
+Referat: <br>
