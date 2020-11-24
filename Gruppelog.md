@@ -182,4 +182,4 @@ Tidspunkt: 08:15-14:00 <br>
 Dagsorden: For lagt projektet over i et JavaFx projekt. Start på Analysefasen, og i tilfælde af gennemførsel af denne påbegyndes designfasen. <br>
 Forberedelse: Ingen <br>
 Fraværende: Omar <br>
-Referat: <br>
+Referat: Start på analysefasen af iteration #2 <br>
