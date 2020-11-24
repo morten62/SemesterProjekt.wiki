@@ -178,7 +178,7 @@ Oprette en version af spillet ver. 1.0 som JavaFx Projekt<br>
 ## Uge 48 <br>
 ## Tirsdag - Projektarbejde <br>
 Tidspunkt: 08:15-14:00 <br>
-Dagsorden: Planlægge GitHub opsætning. <br>
+Dagsorden: For lagt projektet over i et JavaFx projekt. Start på Analysefasen, og i tilfælde af gennemførsel af denne påbegyndes designfasen. <br>
 Forberedelse: Ingen <br>
 Fraværende: Omar <br>
 Referat: <br>
