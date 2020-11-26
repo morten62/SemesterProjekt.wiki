@@ -186,8 +186,8 @@ Referat: Start på analysefasen af iteration #2 <br>
 
 ## Torsdag - Projektarbejde <br>
 Sted: Microsoft Teams <br>
-Tidspunkt: 12:00 - <br>
+Tidspunkt: 12:00 - 14:00 <br>
 Dagsorden: Færdiggørelse af analyse og design for iteration #2 <br>
 Forberedelse: Ingen <br>
 Fraværende: Omar, Morten <br>
-Referat: <br>
+Referat: Kravene blev færdiggjort til analysedelen. Der opstod tvivl i gruppen hvad analyse- og designdelen helt konkret skulle indeholde. En mail blev sendt til vejleder for at belyse dette. Et nyt gruppemøde blev på baggrund af dette aftalt <br>
