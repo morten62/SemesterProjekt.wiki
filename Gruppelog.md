@@ -183,3 +183,11 @@ Dagsorden: For lagt projektet over i et JavaFx projekt. Start på Analysefasen, 
 Forberedelse: Ingen <br>
 Fraværende: Omar <br>
 Referat: Start på analysefasen af iteration #2 <br>
+
+## Torsdag - Projektarbejde <br>
+Sted: Microsoft Teams <br>
+Tidspunkt: 12:00 - <br>
+Dagsorden: Færdiggørelse af analyse og design for iteration #2 <br>
+Forberedelse: Ingen <br>
+Fraværende: <br>
+Referat: <br>
