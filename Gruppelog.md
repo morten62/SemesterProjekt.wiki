@@ -189,5 +189,5 @@ Sted: Microsoft Teams <br>
 Tidspunkt: 12:00 - <br>
 Dagsorden: Færdiggørelse af analyse og design for iteration #2 <br>
 Forberedelse: Ingen <br>
-Fraværende: <br>
+Fraværende: Omar <br>
 Referat: <br>
