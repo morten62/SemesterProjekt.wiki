@@ -199,4 +199,4 @@ Tidspunkt: 12:00- <br>
 Dagsorden: Færdiggøre analyse og designfase af iteration #2 <br>
 Forberedelse: E-tivitet 09 <br>
 Fraværende: Omar, Rasmus, Morten <br>
-Referat: <br>
+Referat: Analysefasen blev færdiggjort, samt størstedelen af designfasen <br>
