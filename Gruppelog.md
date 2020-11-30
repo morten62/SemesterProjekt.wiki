@@ -195,8 +195,8 @@ Referat: Kravene blev færdiggjort til analysedelen. Der opstod tvivl i gruppen 
 ## Uge 49 <br>
 ### Mandag - Projektarbejde <br>
 Sted: Microsoft Teams <br>
-Tidspunkt: 12:00- <br>
+Tidspunkt: 12:00-15:30 <br>
 Dagsorden: Færdiggøre analyse og designfase af iteration #2 <br>
 Forberedelse: E-tivitet 09 <br>
-Fraværende: Omar, Rasmus, Morten <br>
+Fraværende: Omar <br>
 Referat: Analysefasen blev færdiggjort, samt størstedelen af designfasen <br>
