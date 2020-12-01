@@ -207,4 +207,4 @@ Tidspunkt: 08:15 - 12:00 <br>
 Dagsorden: Færdiggøre den sidste del af designfasen. Start på implementering. <br>
 Forberedelse: Ingen <br>
 Fraværende: Omar, Morten, Simon(mødt kl 08:35) <br>
-Referat: <br>
+Referat: Designfasen blev færdiggjort. Opstart på implementeringsfasen. Opgaver er blevet uddelt. <br>
