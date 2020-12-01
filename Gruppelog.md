@@ -200,3 +200,11 @@ Dagsorden: Færdiggøre analyse og designfase af iteration #2 <br>
 Forberedelse: E-tivitet 09 <br>
 Fraværende: Omar <br>
 Referat: Analysefasen blev færdiggjort, samt størstedelen af designfasen <br>
+
+### Tirsdag - Projektarbejde <br>
+Sted: Ø20-604b-1 <br>
+Tidspunkt: 08:15 - 12:00 <br>
+Dagsorden: Færdiggøre den sidste del af designfasen. Start på implementering. <br>
+Forberedelse: Ingen <br>
+Fraværende: Omar, Morten, Simon(mødt kl 08:35) <br>
+Referat: <br>
