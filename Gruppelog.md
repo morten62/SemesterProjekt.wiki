@@ -213,7 +213,7 @@ Referat: Designfasen blev færdiggjort. Opstart på implementeringsfasen. Opgave
 ### Mandag - Projektarbejde <br>
 Sted: Microsoft Teams <br>
 Tidspunkt: 12:00 - <br>
-Dagsorden: Opsamling, samt videre arbejde med spillet <br>
+Dagsorden: Opsamling, samt videre arbejde med spillet efter behov <br>
 Forberedelse: Ingen <br>
 Fraværende: Ingen <br>
-Referat: <br> 
+Referat: Mange er tingene er delvist færdig, hvis ikke færdige, og det forventes at småting og koordinerings problemer, løses til næste fysiske projektmøde. <br> 
