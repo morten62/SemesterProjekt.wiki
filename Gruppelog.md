@@ -208,3 +208,12 @@ Dagsorden: Færdiggøre den sidste del af designfasen. Start på implementering.
 Forberedelse: Ingen <br>
 Fraværende: Omar, Morten, Simon(mødt kl 08:35) <br>
 Referat: Designfasen blev færdiggjort. Opstart på implementeringsfasen. Opgaver er blevet uddelt. <br>
+
+## Uge 50 <br>
+### Mandag - Projektarbejde <br>
+Sted: Microsoft Teams <br>
+Tidspunkt: 12:00 - <br>
+Dagsorden: Opsamling, samt videre arbejde med spillet <br>
+Forberedelse: Ingen <br>
+Fraværende: Ingen <br>
+Referat: <br> 
