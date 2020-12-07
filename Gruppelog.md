@@ -212,7 +212,7 @@ Referat: Designfasen blev færdiggjort. Opstart på implementeringsfasen. Opgave
 ## Uge 50 <br>
 ### Mandag - Projektarbejde <br>
 Sted: Microsoft Teams <br>
-Tidspunkt: 12:00 - <br>
+Tidspunkt: 12:00 - 13:15 <br>
 Dagsorden: Opsamling, samt videre arbejde med spillet efter behov <br>
 Forberedelse: Ingen <br>
 Fraværende: Ingen <br>
