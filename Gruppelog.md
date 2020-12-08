@@ -146,9 +146,9 @@ Referat: Scoresystemet blev færdigjort, og det er nu muligt at vinde spillet. Q
 ## Uge 46 <br>
 ### Tirsdag - Fremlægge projektarbejde <br>
 Tidspunkt: 08:15 - 14:00 <br>
-Dagsorden: <br>
+Dagsorden: Fremlæggelse af iteration #1 <br>
 Forberedelse: Ingen <br>
-Fraværende: Omar 
+Fraværende: Omar(Melding om at Omar er stoppet på uddannelsen. Han vil fremover blive udeladt under fraværende) 
 
 ## Uge 47 <br>
 ### Tirsdag - Projektarbejde <br>
@@ -158,7 +158,7 @@ Analyse af, hvad vi mangler på eksisterende spil<br>
 Layout af grafisk brugerflade<br>
 Tidsplan for videre arbejde<br>
 Forberedelse: Ingen <br>
-Fraværende: Omar, Mike(syg) 
+Fraværende: Mike(syg) 
 
 Tilbagemelding fra vejleder (fælles) <br>
 Referencer skal gerne indgå i tekst. Ryd op i rapportteksten så der ikke er hjælpetekster mv. Alt skal nummereres. Husk figurtekst. Start ikke med et citat. Vær specifik i sprogbrug.<br>
@@ -181,7 +181,7 @@ Sted: Ø20-604b-1 <br>
 Tidspunkt: 08:15-14:00 <br>
 Dagsorden: For lagt projektet over i et JavaFx projekt. Start på Analysefasen, og i tilfælde af gennemførsel af denne påbegyndes designfasen. <br>
 Forberedelse: Ingen <br>
-Fraværende: Omar <br>
+Fraværende: Ingen<br>
 Referat: Start på analysefasen af iteration #2 <br>
 
 ## Torsdag - Projektarbejde <br>
@@ -189,7 +189,7 @@ Sted: Microsoft Teams <br>
 Tidspunkt: 12:00 - 14:00 <br>
 Dagsorden: Færdiggørelse af analyse og design for iteration #2 <br>
 Forberedelse: Ingen <br>
-Fraværende: Omar, Morten <br>
+Fraværende: Morten <br>
 Referat: Kravene blev færdiggjort til analysedelen. Der opstod tvivl i gruppen hvad analyse- og designdelen helt konkret skulle indeholde. En mail blev sendt til vejleder for at belyse dette. Et nyt gruppemøde blev på baggrund af dette aftalt <br>
 
 ## Uge 49 <br>
@@ -198,7 +198,7 @@ Sted: Microsoft Teams <br>
 Tidspunkt: 12:00-15:30 <br>
 Dagsorden: Færdiggøre analyse og designfase af iteration #2 <br>
 Forberedelse: E-tivitet 09 <br>
-Fraværende: Omar <br>
+Fraværende: Ingen<br>
 Referat: Analysefasen blev færdiggjort, samt størstedelen af designfasen <br>
 
 ### Tirsdag - Projektarbejde <br>
@@ -206,7 +206,7 @@ Sted: Ø20-604b-1 <br>
 Tidspunkt: 08:15 - 12:00 <br>
 Dagsorden: Færdiggøre den sidste del af designfasen. Start på implementering. <br>
 Forberedelse: Ingen <br>
-Fraværende: Omar, Morten, Simon(mødt kl 08:35) <br>
+Fraværende: Morten, Simon(mødt kl 08:35) <br>
 Referat: Designfasen blev færdiggjort. Opstart på implementeringsfasen. Opgaver er blevet uddelt. <br>
 
 ## Uge 50 <br>
