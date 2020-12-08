@@ -224,4 +224,4 @@ Tidspunkt: 08:15 - 14:00 <br>
 Dagsorden: At danne overblik over projektet, samt arbejde på spillet <br>
 Forberedelse: Videre arbejde med uddelte opgaver <br>
 Fraværende: Farhiya, Simon(mødt 08:40), Rasmus(mødt 09:15) <br>
-Referat: <br>
+Referat: Der blev arbejdet videre på projektet <br>
