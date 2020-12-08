@@ -223,5 +223,5 @@ Sted: Ø20-604b-1 <br>
 Tidspunkt: 08:15 - 14:00 <br>
 Dagsorden: At danne overblik over projektet, samt arbejde på spillet <br>
 Forberedelse: Videre arbejde med uddelte opgaver <br>
-Fraværende: <br>
+Fraværende: Farhiya, Simon, Rasmus <br>
 Referat: <br>
