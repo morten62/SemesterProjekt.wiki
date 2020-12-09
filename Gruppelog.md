@@ -228,8 +228,8 @@ Referat: Der blev arbejdet videre på projektet <br>
 
 ### Onsdag - Projektarbejde <br>
 Sted: Microsoft Teams <br>
-Tidspunkt: 12:00 - <br>
+Tidspunkt: 12:00 - 14:30 <br>
 Dagsorden: Opsamling og videre arbejde på spillet <br>
 Forberedelse: Arbejde på uddelte opgaver <br>
-Fraværende: <br>
-Referat: <br>
+Fraværende: Rasmus <br>
+Referat: Der blev arbejdet videre på projektet  <br>
