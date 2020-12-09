@@ -225,3 +225,11 @@ Dagsorden: At danne overblik over projektet, samt arbejde på spillet <br>
 Forberedelse: Videre arbejde med uddelte opgaver <br>
 Fraværende: Farhiya, Simon(mødt 08:40), Rasmus(mødt 09:15) <br>
 Referat: Der blev arbejdet videre på projektet <br>
+
+### Onsdag - Projektarbejde <br>
+Sted: Microsoft Teams <br>
+Tidspunkt: 12:00 - <br>
+Dagsorden: Opsamling og videre arbejde på spillet <br>
+Forberedelse: Arbejde på uddelte opgaver <br>
+Fraværende: <br>
+Referat: <br>
