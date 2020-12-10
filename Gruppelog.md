@@ -233,3 +233,11 @@ Dagsorden: Opsamling og videre arbejde på spillet <br>
 Forberedelse: Arbejde på uddelte opgaver <br>
 Fraværende: Rasmus <br>
 Referat: Der blev arbejdet videre på projektet  <br>
+
+### Torsdag - Projektarbejde <br>
+Sted: Microsoft Teams <br>
+Tidspunkt: 14:00 - <br>
+Dagsorden: Opsamling og videre arbejde på projektet <br>
+Forberedelses: Arbejde på uddelte opgaver <br>
+Fraværende: <br>
+Referat: <br>
