@@ -239,5 +239,5 @@ Sted: Microsoft Teams <br>
 Tidspunkt: 14:00 - <br>
 Dagsorden: Opsamling og videre arbejde på projektet <br>
 Forberedelses: Arbejde på uddelte opgaver <br>
-Fraværende: <br>
+Fraværende: Ingen <br>
 Referat: <br>
