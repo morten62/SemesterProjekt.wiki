@@ -240,4 +240,4 @@ Tidspunkt: 14:00 - <br>
 Dagsorden: Opsamling og videre arbejde på projektet <br>
 Forberedelses: Arbejde på uddelte opgaver <br>
 Fraværende: Ingen <br>
-Referat: <br>
+Referat: Der blev arbejdet videre på projektet <br>
