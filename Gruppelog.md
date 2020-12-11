@@ -244,8 +244,8 @@ Referat: Der blev arbejdet videre på projektet <br>
 
 ### Fredag - Projektarbejde <br>
 Sted: Mikes lejlighed <br> 
-Tidspunkt: 10:00 - <br>
+Tidspunkt: 10:00 - 20:30 <br>
 Dagsorden: Færdiggørelse af spillet, samt oprydning i koden <br> 
 Forberedelse: Arbejde på opgaver <br>
 Fraværende: Rasmus(mødt kl 11:00) <br>
-Referat: <br>
+Referat: Spillet blev færddiggjort og afleveret på DigitalEksamen <br>
