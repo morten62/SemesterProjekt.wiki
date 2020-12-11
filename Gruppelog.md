@@ -245,7 +245,7 @@ Referat: Der blev arbejdet videre på projektet <br>
 ### Fredag - Projektarbejde <br>
 Sted: Mikes lejlighed <br> 
 Tidspunkt: 10:00 - <br>
-Dagsorden: Færdiggørelse af spillet <br> 
+Dagsorden: Færdiggørelse af spillet, samt oprydning i koden <br> 
 Forberedelse: Arbejde på opgaver <br>
 Fraværende: Rasmus <br>
 Referat: <br>
