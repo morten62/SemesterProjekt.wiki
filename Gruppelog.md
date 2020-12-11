@@ -241,3 +241,11 @@ Dagsorden: Opsamling og videre arbejde på projektet <br>
 Forberedelses: Arbejde på uddelte opgaver <br>
 Fraværende: Ingen <br>
 Referat: Der blev arbejdet videre på projektet <br>
+
+### Fredag - Projektarbejde <br>
+Sted: Mikes lejlighed <br> 
+Tidspunkt: 10:00 - <br>
+Dagsorden: Færdiggørelse af spillet <br> 
+Forberedelse: Arbejde på opgaver <br>
+Fraværende: Rasmus <br>
+Referat: <br>
