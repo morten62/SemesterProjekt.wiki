@@ -247,5 +247,5 @@ Sted: Mikes lejlighed <br>
 Tidspunkt: 10:00 - <br>
 Dagsorden: Færdiggørelse af spillet, samt oprydning i koden <br> 
 Forberedelse: Arbejde på opgaver <br>
-Fraværende: Rasmus <br>
+Fraværende: Rasmus(mødt kl 11:00) <br>
 Referat: <br>
