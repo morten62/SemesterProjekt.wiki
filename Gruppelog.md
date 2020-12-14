@@ -249,3 +249,12 @@ Dagsorden: Færdiggørelse af spillet, samt oprydning i koden <br>
 Forberedelse: Arbejde på opgaver <br>
 Fraværende: Rasmus(mødt kl 11:00) <br>
 Referat: Spillet blev færddiggjort og afleveret på DigitalEksamen <br>
+
+## Uge 51 <br>
+### Mandag - Projektarbejde <br>
+Sted: Microsoft Teams <br>
+Tidspunkt: 12:00 - <br>
+Dagsorden: Rapportskrivning <br>
+Forberedelse: Test af spil <br>
+Fraværende: <br>
+Referat: <br>
