@@ -253,8 +253,8 @@ Referat: Spillet blev færddiggjort og afleveret på DigitalEksamen <br>
 ## Uge 51 <br>
 ### Mandag - Projektarbejde <br>
 Sted: Microsoft Teams <br>
-Tidspunkt: 12:00 - <br>
+Tidspunkt: 12:00 - 13:40 <br>
 Dagsorden: Rapportskrivning <br>
 Forberedelse: Test af spil <br>
-Fraværende: <br>
-Referat: <br>
+Fraværende: Ingen <br>
+Referat: Der blev uddelt opgaver til gruppemedlemmerne som forventes at være færdig til næste gruppemøde. Problemer med Googles drev service, der forhindrede gruppen i at redigere i rapporten. <br>
