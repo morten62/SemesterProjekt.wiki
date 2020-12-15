@@ -258,3 +258,11 @@ Dagsorden: Rapportskrivning <br>
 Forberedelse: Test af spil <br>
 Fraværende: Ingen <br>
 Referat: Der blev uddelt opgaver til gruppemedlemmerne som forventes at være færdig til næste gruppemøde. Problemer med Googles drev service, der forhindrede gruppen i at redigere i rapporten. <br>
+
+### Tirsdag - Projektarbejde <br>
+Sted: Micrsoft Teams <br>
+Tidspunkt: 08:15 - <br>
+Dagsorden: Rapportskrivning <br>
+Forberedelse: Beskrive impementeringsfaserne <br>
+Fraværende <br>
+Referat: <br>
