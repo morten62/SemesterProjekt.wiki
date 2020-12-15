@@ -261,7 +261,7 @@ Referat: Der blev uddelt opgaver til gruppemedlemmerne som forventes at være f�
 
 ### Tirsdag - Projektarbejde <br>
 Sted: Micrsoft Teams <br>
-Tidspunkt: 08:15 - 09:30, 12:00 - 12:20, 15:00 - <br>
+Tidspunkt: 08:15 - 09:30, 12:00 - 12:20, 15:00 - 15:20 <br>
 Dagsorden: Rapportskrivning <br>
 Forberedelse: Beskrive implementeringsfaserne <br>
 Fraværende: Ingen <br>
