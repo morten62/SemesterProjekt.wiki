@@ -269,8 +269,8 @@ Referat: Ydereligere fordeling af opgaver, kort møde med vejleder. Aftaler om o
 
 ### Onsdag - Projektarbjede <br>
 Sted: Microsoft Teams <br>
-Tidspunkt: 10:00 - 11:15, 13:00 - 13:45, 19:00 - <br>
+Tidspunkt: 10:00 - 11:15, 13:00 - 13:45, 19:00 - 20:30 <br>
 Dagsorden: Opsamling, samt videre rapportskrivning <br>
 Forberedelse: Arbejde på uddelte opgaver <br>
-Fraværende: Rasmus(19:00 - )<br>
-Referat: <br>
+Fraværende: Rasmus(19:00 - 20:30)<br>
+Referat: Videre arbejde på rapporten. Flere opsamlinger blev aftalt i løbet af dagen. <br>
