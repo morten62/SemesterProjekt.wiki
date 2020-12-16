@@ -266,3 +266,11 @@ Dagsorden: Rapportskrivning <br>
 Forberedelse: Beskrive implementeringsfaserne <br>
 Fraværende: Ingen <br>
 Referat: Ydereligere fordeling af opgaver, kort møde med vejleder. Aftaler om opsamlinger, og yderligere opgavefordeling. <br>
+
+### Onsdag - Projektarbjede <br>
+Sted: Microsoft Teams <br>
+Tidspunkt: 10:00 - <br>
+Dagsorden: Opsamling, samt videre rapportskrivning <br>
+Forberedelse: Arbejde på uddelte opgaver <br>
+Fraværende: Ingen <br>
+Referat: <br>
