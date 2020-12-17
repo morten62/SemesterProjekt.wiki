@@ -274,3 +274,11 @@ Dagsorden: Opsamling, samt videre rapportskrivning <br>
 Forberedelse: Arbejde på uddelte opgaver <br>
 Fraværende: Rasmus(19:00 - 20:30)<br>
 Referat: Videre arbejde på rapporten. Flere opsamlinger blev aftalt i løbet af dagen. <br>
+
+### Torsdag - Projektarbejde <br>
+Sted: Microsoft Teams <br>
+Tidspunkt: 09:00 - <br>
+Dagsorden: Rapportskrivning <br>
+Forberedelse: Bearbejdning af uddelte opgaver <br>
+Fraværende: <br>
+Referat: <br>
