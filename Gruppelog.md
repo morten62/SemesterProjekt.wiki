@@ -277,8 +277,8 @@ Referat: Videre arbejde på rapporten. Flere opsamlinger blev aftalt i løbet af
 
 ### Torsdag - Projektarbejde <br>
 Sted: Microsoft Teams <br>
-Tidspunkt: 09:00 - <br>
+Tidspunkt: 09:00 -  <br>
 Dagsorden: Rapportskrivning <br>
 Forberedelse: Bearbejdning af uddelte opgaver <br>
-Fraværende: <br>
+Fraværende: Farhiya (mødt 09:20) <br>
 Referat: <br>
