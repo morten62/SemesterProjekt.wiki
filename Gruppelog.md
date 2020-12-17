@@ -280,5 +280,5 @@ Sted: Microsoft Teams <br>
 Tidspunkt: 09:00 -  <br>
 Dagsorden: Rapportskrivning <br>
 Forberedelse: Bearbejdning af uddelte opgaver <br>
-Fraværende: Farhiya (mødt 09:20) <br>
-Referat: <br>
+Fraværende: Farhiya (mødt 09:20), Rasmus (mødt 10:00) <br>
+Referat:  <br>
