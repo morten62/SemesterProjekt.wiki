@@ -277,8 +277,8 @@ Referat: Videre arbejde på rapporten. Flere opsamlinger blev aftalt i løbet af
 
 ### Torsdag - Projektarbejde <br>
 Sted: Microsoft Teams <br>
-Tidspunkt: 09:00 - 10:15, 13:00 - 13:30, 15:00 - <br>
+Tidspunkt: 09:00 - 10:15, 13:00 - 13:30, 15:00 - 15:50 <br>
 Dagsorden: Rapportskrivning <br>
 Forberedelse: Bearbejdning af uddelte opgaver <br>
 Fraværende: Farhiya (mødt 09:20), Rasmus (mødt 10:00) <br>
-Referat:  <br>
+Referat: Alt indhold til rapporten blev færdiggjort, således kun formatering, rettelser, bilag, og referencer mangler <br>
