@@ -285,8 +285,8 @@ Referat: Alt indhold til rapporten blev færdiggjort, således kun formatering, 
 
 ### Fredag - Projektarbejde <br>
 Sted: Microsoft Teams <br>
-Tidspunkt: 09:00 - <br>
+Tidspunkt: 09:00 - 20:10 <br>
 Dagsorden: Færdiggørelse og aflevering af rapport <br>
 Forberedelse: Gennemlæsning af rapport <br>
-Fraværende: <br>
-Referat: <br>
+Fraværende: Ingen <br>
+Referat: Rapporten blev færdiggjort, og afleveret via DigitalEksamen <br>
