@@ -282,3 +282,11 @@ Dagsorden: Rapportskrivning <br>
 Forberedelse: Bearbejdning af uddelte opgaver <br>
 Fraværende: Farhiya (mødt 09:20), Rasmus (mødt 10:00) <br>
 Referat: Alt indhold til rapporten blev færdiggjort, således kun formatering, rettelser, bilag, og referencer mangler <br>
+
+### Fredag - Projektarbejde <br>
+Sted: Microsoft Teams <br>
+Tidspunkt: 09:00 - <br>
+Dagsorden: Færdiggørelse og aflevering af rapport <br>
+Forberedelse: Gennemlæsning af rapport <br>
+Fraværende: <br>
+Referat: <br>
